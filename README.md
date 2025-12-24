@@ -1,0 +1,2 @@
+project script:
+https://start.aliyun.com/bootstrap.html/#!type=maven-project&language=java&architecture=mvc&platformVersion=3.0.2&packaging=jar&jvmVersion=1.8&groupId=com.zwh.demo&artifactId=sentinel-demo&name=sentinel-demo&description=Demo%20project%20for%20Spring%20Boot&packageName=com.zwh.demo.sentinel-demo&dependencies=web,security,data-jpa,actuator,devtools,sca-sentinel,sca-sentinel-datasource,sca-sentinel-gateway,data-redis
